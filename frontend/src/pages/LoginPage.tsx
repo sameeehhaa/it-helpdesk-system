@@ -44,7 +44,7 @@ export default function LoginPage() {
   };
 
   return (
-    <AuthLayout title="Sign in to IT Helpdesk" subtitle="Report issues and track your support requests">
+    <AuthLayout title="Welcome to IT Helpdesk" subtitle="Report issues and track your support requests">
       <form onSubmit={handleSubmit} noValidate className="space-y-4">
         {formError && <Alert>{formError}</Alert>}
         <TextField
